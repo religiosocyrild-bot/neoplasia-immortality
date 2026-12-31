@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#8f1830">
+  <title>Neoplasia: The Science of Immortality | Group 5</title>
+  <style>
+    :root{--wine:#8f1830;--red:#c62d4d;--ink:#211b20;--muted:#6e6469;--cream:#fbf7f4;--pink:#f8e6e9;--line:#eadde0}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{background:rgba(251,247,244,.92);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+    nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:850;letter-spacing:.02em;color:var(--wine)}.brand span{color:var(--ink);font-weight:550}.links{display:flex;gap:24px;color:var(--muted);font-size:.9rem}.links a:hover{color:var(--red)}
+    .hero{padding:82px 0 62px;background:radial-gradient(circle at 85% 18%,#f6d9df 0,transparent 28%),linear-gradient(135deg,#fffaf8,#f8e9eb)}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--wine);font-size:.78rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase}.dot{width:8px;height:8px;background:var(--red);border-radius:50%}
+    h1{font-size:clamp(2.6rem,7vw,5.4rem);line-height:.98;letter-spacing:-.065em;max-width:850px;margin:22px 0 20px}h1 em{font-style:normal;color:var(--wine)}.lead{font-size:1.12rem;color:var(--muted);max-width:650px;margin:0}.hero-meta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.pill{border:1px solid #e6cbd1;background:#fff9fa;border-radius:999px;padding:8px 14px;font-size:.83rem;color:#6d3542}
+    section{padding:72px 0}.section-kicker{font-size:.75rem;letter-spacing:.16em;text-transform:uppercase;color:var(--red);font-weight:850}.section-title{font-size:clamp(1.8rem,4vw,2.8rem);letter-spacing:-.04em;line-height:1.1;margin:10px 0 14px}.section-copy{color:var(--muted);max-width:680px;margin:0 0 28px}
+    .artifact-board{min-height:420px;border-radius:24px;padding:48px;background:linear-gradient(135deg,#251c21,#8f1830);display:flex;align-items:flex-end;box-shadow:0 24px 60px rgba(69,22,35,.16);color:#fff}.artifact-board strong{display:block;font-size:clamp(2.2rem,6vw,5rem);line-height:.92;letter-spacing:-.05em}.artifact-board span{display:block;margin-top:18px;color:#e9ced5}
+    .concepts{background:#fff}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}.concept{border:1px solid var(--line);border-radius:18px;padding:24px;background:linear-gradient(160deg,#fff,#fff9fa)}.num{font-size:.76rem;color:var(--red);font-weight:850;letter-spacing:.12em}.concept h3{font-size:1.18rem;line-height:1.25;margin:14px 0 9px}.concept p{font-size:.92rem;color:var(--muted);margin:0}
+    .reflection{background:var(--pink)}.reflection-card{max-width:850px;background:#fff;border:1px solid #efd5da;border-radius:22px;padding:clamp(24px,5vw,44px);box-shadow:0 14px 40px rgba(91,34,49,.07)}.quote-mark{font-family:Georgia,serif;font-size:4rem;line-height:.7;color:#e5a9b5}.reflection-card p{font-size:1.12rem;line-height:1.85;margin:16px 0 0}
+    .presentation{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:46px}.presenter-card{min-height:400px;padding:12px;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 18px 45px rgba(45,24,31,.1);transform:rotate(1deg);display:flex}.presenter-card>div{width:100%;border-radius:13px;background:linear-gradient(145deg,#f6dce2,#c62d4d);display:grid;place-items:center;text-align:center;padding:30px;color:#fff}.presenter-card strong{font-size:clamp(2rem,5vw,4.2rem);line-height:1}.presenter-copy p{color:var(--muted)}.small-label{display:inline-block;background:#f5e2e6;color:var(--wine);border-radius:7px;padding:5px 9px;font-size:.76rem;font-weight:750}
+    footer{background:#251c21;color:#e9dfe2;padding:28px 0;font-size:.84rem}footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer span{color:#c7afb7}
+    @media(max-width:760px){.links{gap:13px;font-size:.8rem}.hero{padding:60px 0 48px}section{padding:54px 0}.grid{grid-template-columns:1fr}.presentation{grid-template-columns:1fr;gap:28px}.artifact-board{min-height:320px;padding:28px}.presenter-card{max-width:540px}}
+    @media(max-width:460px){.links a:nth-child(2){display:none}.wrap{width:min(100% - 28px,1120px)}nav{height:62px}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#top">PATHO<span>LOGY / GROUP 05</span></a><div class="links"><a href="#artifact">Artifact</a><a href="#concepts">Key concepts</a><a href="#reflection">Reflection</a><a href="#presentation">Presentation</a></div></nav></header>
+<main id="top">
+  <section class="hero"><div class="wrap"><div class="eyebrow"><span class="dot"></span>Creative Pathology Output</div><h1>NEOPLASIA:<br><em>The Science of Immortality</em></h1><p class="lead">Exploring how cancer cells overcome the limits of normal cell division and sustain their capacity for continued growth.</p><div class="hero-meta"><span class="pill">Group 5</span><span class="pill">Limitless Replicative Potential</span><span class="pill">Pathology</span></div></div></section>
+  <section id="artifact"><div class="wrap"><div class="section-kicker">Featured artifact</div><h2 class="section-title">Presentation overview</h2><p class="section-copy">Our group’s creative output explores the mechanisms behind replicative immortality through a visual, round-based presentation.</p><div class="artifact-board"><div><strong>NEOPLASIA</strong><span>THE SCIENCE OF IMMORTALITY · GROUP 5</span></div></div></div></section>
+  <section class="concepts" id="concepts"><div class="wrap"><div class="section-kicker">What the artifact explores</div><h2 class="section-title">Three mechanisms, one advantage</h2><p class="section-copy">The presentation is organized around key ways cancer cells maintain proliferation and avoid the normal barriers that limit cell growth.</p><div class="grid">
+    <article class="concept"><div class="num">01 / SENESCENCE</div><h3>Evasion of senescence</h3><p>How cancer cells bypass normal cellular aging and growth-arrest signals that would ordinarily limit continued division.</p></article>
+    <article class="concept"><div class="num">02 / MITOTIC CRISIS</div><h3>Evasion of mitotic crisis</h3><p>How cancer cells avoid catastrophic consequences associated with repeated cell division and dysfunctional chromosome ends.</p></article>
+    <article class="concept"><div class="num">03 / SELF-RENEWAL</div><h3>Capacity for self-renewal</h3><p>How cells sustain a population with the ability to continue renewing itself, supporting persistent tumor growth.</p></article>
+  </div></div></section>
+  <section class="reflection" id="reflection"><div class="wrap"><div class="section-kicker">Personal reflection</div><h2 class="section-title">Learning through creating and presenting</h2><div class="reflection-card"><div class="quote-mark">“</div><p>Neoplasia is indeed a complex concept, but creating this artifact helped me better grasp the topic and motivated me to explore it further. Supplementing our creative presentation with Robbins made the concepts more understandable and meaningful. Including this work in my ePortfolio reflects my growth in understanding pathology, applying medical knowledge, and communicating complex concepts creatively as a future physician.</p></div></div></section>
+  <section id="presentation"><div class="wrap presentation"><div class="presenter-copy"><div class="section-kicker">Behind the artifact</div><h2 class="section-title">From learning to sharing</h2><p>Presenting our work gave me the opportunity to communicate the concepts we developed as a group and make the topic more accessible to our classmates. This moment represents the collaboration, preparation, and learning behind our creative output.</p><span class="small-label">In-class presentation · Group 5</span></div><div class="presenter-card"><div><strong>GROUP 5</strong></div></div></div></section>
+</main>
+<footer><div class="wrap"><div><strong>NEOPLASIA: THE SCIENCE OF IMMORTALITY</strong><br><span>Pathology · Group 5</span></div><div>Creative academic portfolio · 2026–2027</div></div></footer>
+</body>
+</html>
